@@ -5,4 +5,6 @@
 ## Documentation
 [Priority 4] How to install NearBeach<br />
 [Priority 4] Basic useage of NearBeach
+## UI/UX
+The aim of NearBeach is to not only look good, function well, but also be very intuitive. We want the user to not be scared of NearBeach, instead we want them to be confident that they are using the software to its full potential.
 
