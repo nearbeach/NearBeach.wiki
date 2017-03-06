@@ -33,7 +33,7 @@ If the bugs are not fixed, then the code will not be merged into production
 2.A complete restructure of code -  bug will have to be minor or have a work around
 
 # Bugzilla
-You can find all bugs on our bugzilla - nearbeach.tk/bugzilla
+You can find all bugs on our [Bugzilla](nearbeach.tk/bugzilla)
 
 # Kanboard
 Our project currently has a [Kanboard](https://nearbeach.tk/kanboard/?controller=BoardViewController&action=readonly&token=604e8d4a0172db3f4f1e0c93ec6a73cfb5849082cd15acbfb17d643b2285) to help plot out new features etc.
