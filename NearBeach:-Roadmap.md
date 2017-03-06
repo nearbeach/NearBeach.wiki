@@ -1,4 +1,5 @@
 # NearBeach: Roadmap
+![There is always an XKCD for it](https://imgs.xkcd.com/comics/new_products.png)
 ## Legend
 [Priority 1] Most important priority<br />
 [Priority 10] Least important priority
