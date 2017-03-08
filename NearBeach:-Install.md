@@ -1,5 +1,6 @@
 # Installation Notes
 ![XKCD tells how it really is](https://imgs.xkcd.com/comics/universal_install_script.png)
+
 The following instructions were created on Ubuntu Server 16.04.02 LTS (https://www.ubuntu.com/download/server) in a virtual machine. However slight modification of the instructions and you be able to install it.
 
 ## Required Software
@@ -29,3 +30,29 @@ https://wiki.debian.org/Apache
 # Install NearBeach
 Please note - this is assuming that you are creating everything from scratch. The steps are in modules and each module can be skipped if an alternative solution has already been presented.
 
+## Create Django Project
+Navigate to an appropriate folder to store web documents. Use the following command to create a Django project
+    django-admin startproject <<project name>>
+Please note - the project name will NOT be called "NearBeach".
+
+## Download NearBeach into Django Project
+    cd ./<<project name>>
+    git clone https://github.com/robotichead/NearBeach
+As the project is currently in ALPHA stage, the project has not been hosted on pip. This will occur during the final stages of the beta where we start implementing the correct version numbering.
+
+## Edit the project's settings.py to include NearBeach
+    nano ./<<project name>>/settings.py
+Add the following line to the "INSTALLED_APPS" section
+    'NearBeach.apps.NearBeachConfig',
+Now save the document
+
+## Edit the project's URL.py to include NearBeach
+    nano ./<<project name>>/url.py
+Either of the following can be entered into the "urlpatterns" section
+    url(r'^', include('NearBeach.urls')),
+    url(r'NearBeach/^', include('NearBeach.urls')),
+
+## Test Server
+Run the following command to test the server.
+    python ./manage.py runserver
+If you do not see any errors then the basic installation has been complete. You will now be able to test the server. However this is not ready for production. localhost:8000/NearBeach or localhost:8000/ depending which line you included in your URL file.
