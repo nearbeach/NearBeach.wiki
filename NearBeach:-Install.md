@@ -54,5 +54,7 @@ Either of the following can be entered into the "urlpatterns" section
 
 ## Test Server
 Run the following command to test the server.
+
     python ./manage.py runserver
+
 If you do not see any errors then the basic installation has been complete. You will now be able to test the server. However this is not ready for production. localhost:8000/NearBeach or localhost:8000/ depending which line you included in your URL file.
