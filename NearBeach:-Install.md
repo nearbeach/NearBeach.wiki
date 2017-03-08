@@ -1,12 +1,18 @@
 # Installation Notes
 ![XKCD tells how it really is](https://imgs.xkcd.com/comics/universal_install_script.png)
 
-The following instructions were created on Ubuntu Server 16.04.02 LTS (https://www.ubuntu.com/download/server) in a virtual machine. However slight modification of the instructions and you be able to install it.
+The following instructions were created on Ubuntu Server 16.04.02 LTS (https://www.ubuntu.com/download/server) in a virtual machine. However slight modification of the instructions and you will be able to install it on most devices.
 
-## Required Software
+## Required Software for Testing
+* Python 2 or 3
+* Django
+
+## Required Software for Production
 * Python 2 or 3
 * Django
 * Apache2
+
+Please note - I have not tested NearBeach with other webserver software
 
 # Install Python
 Please install python from the following website - https://www.python.org/downloads/
@@ -32,23 +38,34 @@ Please note - this is assuming that you are creating everything from scratch. Th
 
 ## Create Django Project
 Navigate to an appropriate folder to store web documents. Use the following command to create a Django project
+
     django-admin startproject <<project name>>
+
 Please note - the project name will NOT be called "NearBeach".
 
 ## Download NearBeach into Django Project
+
     cd ./<<project name>>
     git clone https://github.com/robotichead/NearBeach
+
 As the project is currently in ALPHA stage, the project has not been hosted on pip. This will occur during the final stages of the beta where we start implementing the correct version numbering.
 
 ## Edit the project's settings.py to include NearBeach
+
     nano ./<<project name>>/settings.py
+
 Add the following line to the "INSTALLED_APPS" section
+
     'NearBeach.apps.NearBeachConfig',
+
 Now save the document
 
 ## Edit the project's URL.py to include NearBeach
+
     nano ./<<project name>>/url.py
+
 Either of the following can be entered into the "urlpatterns" section
+
     url(r'^', include('NearBeach.urls')),
     url(r'NearBeach/^', include('NearBeach.urls')),
 
