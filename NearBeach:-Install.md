@@ -75,3 +75,11 @@ Run the following command to test the server.
     python ./manage.py runserver
 
 If you do not see any errors then the basic installation has been complete. You will now be able to test the server. However this is not ready for production. localhost:8000/NearBeach or localhost:8000/ depending which line you included in your URL file.
+
+# Create Database/Migrations
+In the terminal, type the following commands
+
+    python ./manage.py migrate
+    python ./manage.py migrate NearBeach
+
+Next you will need to create a super user
