@@ -76,10 +76,21 @@ Run the following command to test the server.
 
 If you do not see any errors then the basic installation has been complete. You will now be able to test the server. However this is not ready for production. localhost:8000/NearBeach or localhost:8000/ depending which line you included in your URL file.
 
-# Create Database/Migrations
-In the terminal, type the following commands
+## Create Database/Migrations
+The database will need to be setup. Please note by default Django uses sqlite3, however it is possible to setup NearBeach to use a mysql database.
 
     python ./manage.py migrate
     python ./manage.py migrate NearBeach
 
-Next you will need to create a super user
+## Create superuser
+A superuser will need to be created. This superuser will be able to enter the ADMIN site of Django, which from there will be able to do administration items.
+
+    python ./manage.py createsuperuser
+
+Enter in the correct details for the superuser
+
+## SQLITE3 - allow apache2 access to edit.
+
+
+## Create the default groups in NearBeach
+After a super user has been created, go to the administration section and choose "Group"
