@@ -94,3 +94,6 @@ Enter in the correct details for the superuser
 
 ## Create the default groups in NearBeach
 After a super user has been created, go to the administration section and choose "Group"
+
+## Enabling reCAPTCHA
+[write documentation]
