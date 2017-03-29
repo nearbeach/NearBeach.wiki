@@ -22,14 +22,18 @@ When I am happy with the outcome of the project, I will release it to the versio
 # Testing
 ## Testing Cycle
 1.Declare a testing branch off current branch
+
 2.Test ALL functionality in branch and log all bugs
+
 3.Review code and fix ALL bugs
+
 4.Repeate from 2.) until no. bugs are next to nothing.
 
 If the bugs are not fixed, then the code will not be merged into production
 
 ### Exceptions
 1.Bug can not be fixed in current release - bug will have to be minor
+
 2.A complete restructure of code -  bug will have to be minor or have a work around
 
 # Bugzilla
