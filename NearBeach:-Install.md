@@ -70,13 +70,15 @@ The following variables will need to be placed into your settings.py.
 
 Please note - this is a temporary solution.
 
+## Setup email
+
     nano ./<<project name>>/settings.py
 
 Add the following fields into the settings.py
 
 ``
 
-## Setup email
+
 
 ## Edit the project's URL.py to include NearBeach
 
