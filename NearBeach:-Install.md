@@ -23,18 +23,15 @@ Please follow the instructions from the following website - https://docs.djangop
 # Install Apache2
 If you are only testing NearBeach to see if it meets your requirements, the Django web framework has a testing server built into it. You can easily use this to test NearBeach without having to install Apache2.
 
-## Windows
-???
 ## Linux
 ### Ubuntu
 https://help.ubuntu.com/lts/serverguide/httpd.html
 ### Debian
 https://wiki.debian.org/Apache
-## Mac
-??? Macs can be webservers?
+
 
 # Install NearBeach
-Please note - this is assuming that you are creating everything from scratch. The steps are in modules and each module can be skipped if an alternative solution has already been presented.
+The following instructions are assuming that you are setting up NearBeach from scratch. If you have already setup the current module or have setup an equivalent, then you may skip that module.  The steps are in modules and each module can be skipped if an alternative solution has already been presented.
 
 ## Create Django Project
 Navigate to an appropriate folder to store web documents. Use the following command to create a Django project
@@ -59,6 +56,27 @@ Add the following line to the "INSTALLED_APPS" section
     'NearBeach.apps.NearBeachConfig',
 
 Now save the document
+
+### Enabling reCAPTCHA (optional)
+
+Register an account at [Google reCAPTCHA](https://www.google.com/recaptcha/intro/invisible.html).
+
+    nano ./<<project name>>/settings.py
+
+The following variables will need to be placed into your settings.py. 
+
+    RECAPTCHA_PUBLIC_KEY = 'Your public key'
+    RECAPTCHA_PRIVATE_KEY = 'Your private key'
+
+Please note - this is a temporary solution.
+
+    nano ./<<project name>>/settings.py
+
+Add the following fields into the settings.py
+
+``
+
+## Setup email
 
 ## Edit the project's URL.py to include NearBeach
 
