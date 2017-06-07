@@ -78,7 +78,15 @@ Add the following fields into the settings.py
 
 ``
 
+## Security
+Add the following lines of code into the settings.py
 
+---------
+SECURE_SSL_REDIRECT = True
+SESSION_COOKIE_SECURE = True
+CSRF_COOKIE_SECURE = True
+CSRF_HTTPONLY = True
+---------
 
 ## Edit the project's URL.py to include NearBeach
 
