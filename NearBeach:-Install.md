@@ -124,3 +124,17 @@ After a super user has been created, go to the administration section and choose
 
 ## Enabling reCAPTCHA
 [write documentation]
+
+## Allowing Apache2 to access static and media files
+
+The following will need to be added to your apache configuration files (/etc/apache2/sites-enabled/)
+
+    Alias /static/ /{location to project}/static
+    <Directory {location to project}/static/>
+        Require all granted
+    </Directory>
+
+    Alias /media/ /{location to project}/media/
+    <Directory {location to project}/media/}
+        Require all granted
+    </Directory>
