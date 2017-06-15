@@ -70,13 +70,6 @@ The following variables will need to be placed into your settings.py.
 
 Please note - this is a temporary solution.
 
-## Setup email
-
-    nano ./<<project name>>/settings.py
-
-Add the following fields into the settings.py
-
-``
 
 ## Security
 Add the following lines of code into the settings.py
@@ -87,6 +80,8 @@ Add the following lines of code into the settings.py
     CSRF_HTTPONLY = True
 
 ## Email
+
+    nano ./<<project name>>/settings.py
 
 Add the following lines of code into the settings.py
 
