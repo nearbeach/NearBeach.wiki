@@ -86,6 +86,18 @@ Add the following lines of code into the settings.py
     CSRF_COOKIE_SECURE = True
     CSRF_HTTPONLY = True
 
+## Email
+
+Add the following lines of code into the settings.py
+
+    EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+    EMAIL_USE_TLS = True
+    EMAIL_HOST = '<< your email host >>'
+    EMAIL_PORT = 25
+    EMAIL_HOST_USER = '<< your username >>'
+    EMAIL_HOST_PASSWORD = '<< your password >>'
+    DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
+
 
 ## Edit the project's URL.py to include NearBeach
 
