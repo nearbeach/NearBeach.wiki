@@ -96,6 +96,11 @@ Either of the following can be entered into the "urlpatterns" section
     url(r'^', include('NearBeach.urls')),
     url(r'NearBeach/^', include('NearBeach.urls')),
 
+Please make sure that the following import is included at the top of the file
+
+    from django.conf.urls import include
+
+
 ## Test Server
 Run the following command to test the server.
 
@@ -116,14 +121,19 @@ A superuser will need to be created. This superuser will be able to enter the AD
 
 Enter in the correct details for the superuser
 
+## Collect the static
+
+The website uses static images, javascript, and CSS. You will need to collect this data to the static folder (set in the settings.py). Please run the following command
+
+    python ./manage.py collectstatic
+
 ## SQLITE3 - allow apache2 access to edit.
 
 
 ## Create the default groups in NearBeach
 After a super user has been created, go to the administration section and choose "Group"
 
-## Enabling reCAPTCHA
-[write documentation]
+
 
 ## Allowing Apache2 to access static and media files
 
@@ -138,3 +148,5 @@ The following will need to be added to your apache configuration files (/etc/apa
     <Directory {location to project}/media/}
         Require all granted
     </Directory>
+
+## Deploying Website
