@@ -6,11 +6,13 @@ The following instructions were created on Ubuntu Server 16.04.02 LTS (https://w
 ## Required Software for Testing
 * Python 2 or 3
 * Django
+* Pillow
 
 ## Required Software for Production
 * Python 2 or 3
 * Django
-* Apache2
+* Pillow
+* Apache2 or variant
 
 Please note - I have not tested NearBeach with other webserver software
 
