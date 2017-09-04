@@ -24,7 +24,13 @@ Please follow the instructions from the following website - https://docs.djangop
 
 # Install Django Modules
 
-Django will require you to install the following
+Django will require you to install the following. First you will need to install some libraries.
+
+Debian/Ubuntu
+    
+    sudo apt-get install python-imaging
+
+Django Libraries to install
 
     sudo pip install pillow simplejson
 
