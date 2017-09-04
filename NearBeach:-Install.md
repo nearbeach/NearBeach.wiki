@@ -96,6 +96,27 @@ Add the following lines of code into the settings.py
     DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 
 
+## Private Documents
+
+    nano ./<<project name>>/settings.py
+
+Add the following lines of code into the settings.py
+
+    PRIVATE_MEDIA_URL = '/private/' #Can change
+    if DEBUG:
+        # dev
+        import os
+    
+        PROJECT_PATH = os.path.abspath(os.path.dirname(__file__))
+        PRIVATE_MEDIA_ROOT = os.path.join(PROJECT_PATH, 'private')
+        PRIVATE_MEDIA_SERVER = 'private_media.servers.DefaultServer'
+    else:
+        # prod
+        PRIVATE_MEDIA_ROOT = '<< private documents location >>'
+        PRIVATE_MEDIA_SERVER = 'private_media.servers.ApacheXSendfileServer'
+
+
+
 ## Edit the project's URL.py to include NearBeach
 
     nano ./<<project name>>/url.py
