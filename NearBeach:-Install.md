@@ -121,6 +121,13 @@ Add the following lines of code into the settings.py
         PRIVATE_MEDIA_ROOT = '<< private documents location >>'
         PRIVATE_MEDIA_SERVER = 'ApacheXSendfileServer'
 
+The following redundant code will need to be used at the moment.
+
+    STATIC_URL = '/static/'
+    STATIC_ROOT= os.path.join(BASE_DIR,'static/')
+    MEDIA_URL = '/media/'
+    MEDIA_ROOT = os.path.join(BASE_DIR,'media/')
+
 
 
 ## Edit the project's URL.py to include NearBeach
