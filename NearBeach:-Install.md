@@ -28,7 +28,7 @@ Django will require you to install the following. First you will need to install
 
 Debian/Ubuntu
     
-    sudo apt-get install python-imaging
+    sudo apt-get install python-imaging python-dev
 
 Django Libraries to install
 
