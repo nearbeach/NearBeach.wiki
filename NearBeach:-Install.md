@@ -22,6 +22,12 @@ Please install python from the following website - https://www.python.org/downlo
 # Install Django
 Please follow the instructions from the following website - https://docs.djangoproject.com/en/1.10/topics/install/
 
+# Install Django Modules
+
+Django will require you to install the following
+
+    sudo pip install pillow simplejson
+
 # Install Apache2
 If you are only testing NearBeach to see if it meets your requirements, the Django web framework has a testing server built into it. You can easily use this to test NearBeach without having to install Apache2.
 
@@ -109,11 +115,11 @@ Add the following lines of code into the settings.py
     
         PROJECT_PATH = os.path.abspath(os.path.dirname(__file__))
         PRIVATE_MEDIA_ROOT = os.path.join(PROJECT_PATH, 'private')
-        PRIVATE_MEDIA_SERVER = 'private_media.servers.DefaultServer'
+        PRIVATE_MEDIA_SERVER = 'DefaultServer'
     else:
         # prod
         PRIVATE_MEDIA_ROOT = '<< private documents location >>'
-        PRIVATE_MEDIA_SERVER = 'private_media.servers.ApacheXSendfileServer'
+        PRIVATE_MEDIA_SERVER = 'ApacheXSendfileServer'
 
 
 
