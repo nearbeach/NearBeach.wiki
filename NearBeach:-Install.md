@@ -150,12 +150,6 @@ Please make sure that the following import is included at the top of the file
     from django.conf.urls import include
 
 
-## Test Server
-Run the following command to test the server.
-
-    python ./manage.py runserver
-
-If you do not see any errors then the basic installation has been complete. You will now be able to test the server. However this is not ready for production. localhost:8000/NearBeach or localhost:8000/ depending which line you included in your URL file.
 
 ## Create Database/Migrations
 The database will need to be setup. Please note by default Django uses sqlite3, however it is possible to setup NearBeach to use a mysql database.
@@ -177,6 +171,14 @@ The website uses static images, javascript, and CSS. You will need to collect th
     python ./manage.py collectstatic
 
 ## SQLITE3 - allow apache2 access to edit.
+
+
+## Test Server
+Run the following command to test the server.
+
+    python ./manage.py runserver
+
+If you do not see any errors then the basic installation has been complete. You will now be able to test the server. However this is not ready for production. localhost:8000/NearBeach or localhost:8000/ depending which line you included in your URL file.
 
 
 ## Create the default groups in NearBeach
