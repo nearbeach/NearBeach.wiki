@@ -1,6 +1,8 @@
 # Installation Notes
 ![XKCD tells how it really is](https://imgs.xkcd.com/comics/universal_install_script.png)
 
+Better installation instructions can be found on our confluence documentation - https://nearbeach.atlassian.net/wiki/spaces/HTI/overview
+
 The following instructions were created on Ubuntu Server 16.04.02 LTS (https://www.ubuntu.com/download/server) in a virtual machine. However slight modification of the instructions and you will be able to install it on most devices.
 
 ## Required Software for Testing
