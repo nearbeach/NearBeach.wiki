@@ -28,11 +28,11 @@ Django will require you to install the following. First you will need to install
 
 Debian/Ubuntu
     
-    sudo apt-get install python-imaging python-dev libjpeg8-dev libapache2-mod-wsgi virtualenv
+    sudo apt-get install python-imaging python-dev libjpeg8-dev libapache2-mod-wsgi virtualenv libmysqlclient-dev
 
 Django Libraries to install
 
-    sudo pip install Django==1.11 simplejson pillow
+    sudo pip install Django==1.11 simplejson pillow mysqlclient
 
 # Install Apache2
 If you are only testing NearBeach to see if it meets your requirements, the Django web framework has a testing server built into it. You can easily use this to test NearBeach without having to install Apache2.
